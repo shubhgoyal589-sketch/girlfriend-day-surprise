@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Girlfriend's Day ❤️</title>
+
+<style>
+body{
+margin:0;
+padding:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#ff5f9e,#ff8ac5);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+overflow:hidden;
+}
+
+.card{
+background:white;
+width:90%;
+max-width:700px;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.3);
+text-align:center;
+animation:fade 2s;
+}
+
+h1{
+color:#ff2e63;
+font-size:40px;
+}
+
+p{
+font-size:20px;
+line-height:1.8;
+color:#444;
+}
+
+button{
+padding:15px 35px;
+font-size:20px;
+border:none;
+border-radius:50px;
+background:#ff2e63;
+color:white;
+cursor:pointer;
+margin-top:20px;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+.hearts{
+position:absolute;
+width:100%;
+height:100%;
+overflow:hidden;
+top:0;
+left:0;
+pointer-events:none;
+}
+
+span{
+position:absolute;
+color:red;
+font-size:30px;
+animation:float 8s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+100%{
+transform:translateY(-120vh);
+opacity:1;
+}
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:scale(.8);
+}
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="hearts"></div>
+
+<div class="card">
+
+<h1>💖 Happy Girlfriend's Day Bhumi 💖</h1>
+
+<p>
+
+Happy Girlfriend's Day, my love. ❤️<br><br>
+
+Main jaanta hoon ki humare beech kabhi bhi kutte-billiyon wali ladai ho jaati hai 😅, lekin ek baat kabhi nahi badlegi — <b>main tumse sach mein bahut pyaar karta hoon aur hamesha karta rahunga.</b><br><br>
+
+Tumhe apni girlfriend kehne ke liye maine ek time par bahut wait kiya tha, aur aaj bhi har din tumhare saath hona mere liye special hai. ❤️<br><br>
+
+Thank you for being a part of my life, for all the smiles, memories, aur even hamari cute si fights. Tum meri favourite ho... aaj bhi aur hamesha. 🫶<br><br>
+
+<b>Happy Girlfriend's Day! You're stuck with me forever. 💋😘❤️</b><br><br>
+
+Love,<br>
+<b>Shubh 💋</b>
+
+</p>
+
+<button onclick="alert('I Love You Bhumi ❤️ Forever & Always 💍')">
+Click Here ❤️
+</button>
+
+</div>
+
+<script>
+const hearts=document.querySelector(".hearts");
+
+setInterval(()=>{
+const heart=document.createElement("span");
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"%";
+heart.style.fontSize=(20+Math.random()*30)+"px";
+heart.style.animationDuration=(5+Math.random()*5)+"s";
+hearts.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},9000);
+
+},250);
+</script>
+
+</body>
+</html>
